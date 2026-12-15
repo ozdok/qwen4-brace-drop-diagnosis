@@ -1,0 +1,1636 @@
+{
+  "label": "no-hostar_ce",
+  "timestamp_utc": "2026-12-13T22:07:19Z",
+  "url": "http://127.0.0.1:8051/v1/completions",
+  "model": "qwen4-35b-a3b-w4a16",
+  "temperature": 0.0,
+  "top_logprobs": 5,
+  "results": [
+    {
+      "id": "107886_siteA_pre_bracket",
+      "title": "107886 site A (before \"] \u2014 needs \"]}}, )",
+      "expected": "\"]}}, ",
+      "key_step": 0,
+      "emitted": "\", \"confidence\"]},",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "\",",
+          "delta_1_2": 3.5,
+          "top": [
+            {
+              "token": "\",",
+              "logprob": -0.0298,
+              "prob_pct": 97.06
+            },
+            {
+              "token": "\"]",
+              "logprob": -3.5298,
+              "prob_pct": 2.93
+            },
+            {
+              "token": "\"],",
+              "logprob": -10.6548,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\"]}",
+              "logprob": -10.6548,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\"",
+              "logprob": -12.2173,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": " \"",
+          "delta_1_2": 14.9375,
+          "top": [
+            {
+              "token": " \"",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "\"]",
+              "logprob": -14.9375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " ...",
+              "logprob": -15.5,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \\\"",
+              "logprob": -15.5,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " ",
+              "logprob": -16.3125,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": "confidence",
+          "delta_1_2": 11.875,
+          "top": [
+            {
+              "token": "confidence",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": " confidence",
+              "logprob": -11.875,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "conf",
+              "logprob": -12.375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\"]",
+              "logprob": -13.5,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "configuration",
+              "logprob": -13.75,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "\"]",
+          "delta_1_2": 7.0,
+          "top": [
+            {
+              "token": "\"]",
+              "logprob": -0.0011,
+              "prob_pct": 99.89
+            },
+            {
+              "token": "\"],",
+              "logprob": -7.0011,
+              "prob_pct": 0.09
+            },
+            {
+              "token": "\",",
+              "logprob": -8.8761,
+              "prob_pct": 0.01
+            },
+            {
+              "token": "\"]}",
+              "logprob": -10.0011,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\"",
+              "logprob": -11.8761,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "picked": "},",
+          "delta_1_2": 1.875,
+          "top": [
+            {
+              "token": "},",
+              "logprob": -0.1466,
+              "prob_pct": 86.36
+            },
+            {
+              "token": "}},",
+              "logprob": -2.0216,
+              "prob_pct": 13.24
+            },
+            {
+              "token": "}}",
+              "logprob": -5.6466,
+              "prob_pct": 0.35
+            },
+            {
+              "token": "}],",
+              "logprob": -8.3966,
+              "prob_pct": 0.02
+            },
+            {
+              "token": "}),",
+              "logprob": -10.1466,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107886_siteA_post_bracket",
+      "title": "107886 site A (after ] \u2014 needs }}, )",
+      "expected": "}}, ",
+      "key_step": 0,
+      "emitted": "}}, \"contradictions",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "}},",
+          "delta_1_2": 0.25,
+          "top": [
+            {
+              "token": "}},",
+              "logprob": -0.5843,
+              "prob_pct": 55.75
+            },
+            {
+              "token": "},",
+              "logprob": -0.8343,
+              "prob_pct": 43.42
+            },
+            {
+              "token": "}}",
+              "logprob": -4.8343,
+              "prob_pct": 0.8
+            },
+            {
+              "token": "}}}",
+              "logprob": -8.8343,
+              "prob_pct": 0.01
+            },
+            {
+              "token": "}],",
+              "logprob": -9.0843,
+              "prob_pct": 0.01
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": " \"",
+          "delta_1_2": 9.5625,
+          "top": [
+            {
+              "token": " \"",
+              "logprob": -0.0001,
+              "prob_pct": 99.99
+            },
+            {
+              "token": " {\"",
+              "logprob": -9.5626,
+              "prob_pct": 0.01
+            },
+            {
+              "token": " \"_",
+              "logprob": -11.0626,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \\\"",
+              "logprob": -11.9376,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"\"",
+              "logprob": -12.0626,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": "contr",
+          "delta_1_2": 0.375,
+          "top": [
+            {
+              "token": "contr",
+              "logprob": -1.7844,
+              "prob_pct": 16.79
+            },
+            {
+              "token": "conf",
+              "logprob": -2.1594,
+              "prob_pct": 11.54
+            },
+            {
+              "token": "ex",
+              "logprob": -2.1594,
+              "prob_pct": 11.54
+            },
+            {
+              "token": "g",
+              "logprob": -2.2844,
+              "prob_pct": 10.18
+            },
+            {
+              "token": "limitations",
+              "logprob": -2.7844,
+              "prob_pct": 6.18
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "ad",
+          "delta_1_2": 6.5,
+          "top": [
+            {
+              "token": "ad",
+              "logprob": -0.0022,
+              "prob_pct": 99.78
+            },
+            {
+              "token": "ary",
+              "logprob": -6.5022,
+              "prob_pct": 0.15
+            },
+            {
+              "token": "arian",
+              "logprob": -7.6272,
+              "prob_pct": 0.05
+            },
+            {
+              "token": "ar",
+              "logprob": -9.6272,
+              "prob_pct": 0.01
+            },
+            {
+              "token": "adic",
+              "logprob": -10.0022,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "picked": "ictions",
+          "delta_1_2": 5.25,
+          "top": [
+            {
+              "token": "ictions",
+              "logprob": -0.0062,
+              "prob_pct": 99.38
+            },
+            {
+              "token": "iction",
+              "logprob": -5.2562,
+              "prob_pct": 0.52
+            },
+            {
+              "token": "ictory",
+              "logprob": -7.0062,
+              "prob_pct": 0.09
+            },
+            {
+              "token": "ict",
+              "logprob": -9.7562,
+              "prob_pct": 0.01
+            },
+            {
+              "token": "icted",
+              "logprob": -10.1312,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107886_siteB_repairedA_pre_bracket",
+      "title": "107886 site B (repaired A, before \"] \u2014 needs \"]}}, {)",
+      "expected": "\"]}}, {",
+      "key_step": 1,
+      "emitted": "\"]}, {\"goal\":",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "\"]",
+          "delta_1_2": 4.0,
+          "top": [
+            {
+              "token": "\"]",
+              "logprob": -0.0309,
+              "prob_pct": 96.96
+            },
+            {
+              "token": "\",",
+              "logprob": -4.0309,
+              "prob_pct": 1.78
+            },
+            {
+              "token": "\"],",
+              "logprob": -4.6559,
+              "prob_pct": 0.95
+            },
+            {
+              "token": "\"]}",
+              "logprob": -5.7809,
+              "prob_pct": 0.31
+            },
+            {
+              "token": "\"}",
+              "logprob": -10.9684,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": "},",
+          "delta_1_2": 4.25,
+          "top": [
+            {
+              "token": "},",
+              "logprob": -0.0192,
+              "prob_pct": 98.1
+            },
+            {
+              "token": "}}",
+              "logprob": -4.2692,
+              "prob_pct": 1.4
+            },
+            {
+              "token": "}]",
+              "logprob": -5.5192,
+              "prob_pct": 0.4
+            },
+            {
+              "token": "}\"",
+              "logprob": -7.7692,
+              "prob_pct": 0.04
+            },
+            {
+              "token": "}},",
+              "logprob": -8.2692,
+              "prob_pct": 0.03
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": " {\"",
+          "delta_1_2": 4.625,
+          "top": [
+            {
+              "token": " {\"",
+              "logprob": -0.0099,
+              "prob_pct": 99.02
+            },
+            {
+              "token": " \"",
+              "logprob": -4.6349,
+              "prob_pct": 0.97
+            },
+            {
+              "token": " {...",
+              "logprob": -10.5099,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " [{\"",
+              "logprob": -11.4474,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " {},",
+              "logprob": -11.6349,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "goal",
+          "delta_1_2": 5.375,
+          "top": [
+            {
+              "token": "goal",
+              "logprob": -0.0178,
+              "prob_pct": 98.24
+            },
+            {
+              "token": "context",
+              "logprob": -5.3928,
+              "prob_pct": 0.45
+            },
+            {
+              "token": "task",
+              "logprob": -6.3928,
+              "prob_pct": 0.17
+            },
+            {
+              "token": "output",
+              "logprob": -6.3928,
+              "prob_pct": 0.17
+            },
+            {
+              "token": "notes",
+              "logprob": -7.3928,
+              "prob_pct": 0.06
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "picked": "\":",
+          "delta_1_2": 13.5625,
+          "top": [
+            {
+              "token": "\":",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "\":\"",
+              "logprob": -13.5625,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\",",
+              "logprob": -14.625,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\\\":",
+              "logprob": -15.0,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \":",
+              "logprob": -16.25,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107886_siteB_repairedA_post_bracket",
+      "title": "107886 site B (repaired A, after ] \u2014 needs }}, {)",
+      "expected": "}}, {",
+      "key_step": 0,
+      "emitted": "}, {\"goal\": \"",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "},",
+          "delta_1_2": 3.5,
+          "top": [
+            {
+              "token": "},",
+              "logprob": -0.0321,
+              "prob_pct": 96.84
+            },
+            {
+              "token": "}}",
+              "logprob": -3.5321,
+              "prob_pct": 2.92
+            },
+            {
+              "token": "}]",
+              "logprob": -6.4071,
+              "prob_pct": 0.16
+            },
+            {
+              "token": "}},",
+              "logprob": -8.0321,
+              "prob_pct": 0.03
+            },
+            {
+              "token": "}\",",
+              "logprob": -8.7821,
+              "prob_pct": 0.02
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": " {\"",
+          "delta_1_2": 5.25,
+          "top": [
+            {
+              "token": " {\"",
+              "logprob": -0.0053,
+              "prob_pct": 99.47
+            },
+            {
+              "token": " \"",
+              "logprob": -5.2553,
+              "prob_pct": 0.52
+            },
+            {
+              "token": " {...",
+              "logprob": -11.6928,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " [{\"",
+              "logprob": -11.6928,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " (\"",
+              "logprob": -12.4428,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": "goal",
+          "delta_1_2": 6.125,
+          "top": [
+            {
+              "token": "goal",
+              "logprob": -0.0087,
+              "prob_pct": 99.13
+            },
+            {
+              "token": "context",
+              "logprob": -6.1337,
+              "prob_pct": 0.22
+            },
+            {
+              "token": "focus",
+              "logprob": -7.5087,
+              "prob_pct": 0.05
+            },
+            {
+              "token": "go",
+              "logprob": -7.6337,
+              "prob_pct": 0.05
+            },
+            {
+              "token": "notes",
+              "logprob": -7.8212,
+              "prob_pct": 0.04
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "\":",
+          "delta_1_2": 13.8125,
+          "top": [
+            {
+              "token": "\":",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "\":\"",
+              "logprob": -13.8125,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\",",
+              "logprob": -15.5,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\\\":",
+              "logprob": -15.875,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \":",
+              "logprob": -16.5625,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "picked": " \"",
+          "delta_1_2": 11.1875,
+          "top": [
+            {
+              "token": " \"",
+              "logprob": -0.0001,
+              "prob_pct": 99.99
+            },
+            {
+              "token": " \"\\\"",
+              "logprob": -11.1876,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"\",",
+              "logprob": -11.8751,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"...",
+              "logprob": -12.1876,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"(",
+              "logprob": -12.1876,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107888_siteA_pre_bracket",
+      "title": "107888 site A (before \"] \u2014 needs \"]}}}}, )",
+      "expected": "\"]}}}}, ",
+      "key_step": 1,
+      "emitted": "\"]}}, \"required\":",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "\"]",
+          "delta_1_2": 3.75,
+          "top": [
+            {
+              "token": "\"]",
+              "logprob": -0.0289,
+              "prob_pct": 97.15
+            },
+            {
+              "token": "\",",
+              "logprob": -3.7789,
+              "prob_pct": 2.28
+            },
+            {
+              "token": "\"],",
+              "logprob": -5.2789,
+              "prob_pct": 0.51
+            },
+            {
+              "token": "\"]}",
+              "logprob": -8.5914,
+              "prob_pct": 0.02
+            },
+            {
+              "token": "\"",
+              "logprob": -9.9664,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": "}},",
+          "delta_1_2": 1.875,
+          "top": [
+            {
+              "token": "}},",
+              "logprob": -0.155,
+              "prob_pct": 85.64
+            },
+            {
+              "token": "}}",
+              "logprob": -2.03,
+              "prob_pct": 13.13
+            },
+            {
+              "token": "},",
+              "logprob": -4.405,
+              "prob_pct": 1.22
+            },
+            {
+              "token": "}],",
+              "logprob": -10.405,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "}}}",
+              "logprob": -12.0925,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": " \"",
+          "delta_1_2": 11.25,
+          "top": [
+            {
+              "token": " \"",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": " \"_",
+              "logprob": -11.25,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"__",
+              "logprob": -13.6875,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\n",
+              "logprob": -14.1875,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"$",
+              "logprob": -14.25,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "required",
+          "delta_1_2": 5.0,
+          "top": [
+            {
+              "token": "required",
+              "logprob": -0.007,
+              "prob_pct": 99.3
+            },
+            {
+              "token": "additional",
+              "logprob": -5.007,
+              "prob_pct": 0.67
+            },
+            {
+              "token": "requires",
+              "logprob": -9.882,
+              "prob_pct": 0.01
+            },
+            {
+              "token": "ex",
+              "logprob": -10.382,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "min",
+              "logprob": -10.632,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "picked": "\":",
+          "delta_1_2": 12.4375,
+          "top": [
+            {
+              "token": "\":",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "\\\":",
+              "logprob": -12.4375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\":[\"",
+              "logprob": -15.0,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\",",
+              "logprob": -15.25,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "**:",
+              "logprob": -15.375,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107888_siteA_post_bracket",
+      "title": "107888 site A (after ] \u2014 needs }}}}, )",
+      "expected": "}}}}, ",
+      "key_step": 0,
+      "emitted": "}}, \"required\": [\"",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "}},",
+          "delta_1_2": 1.75,
+          "top": [
+            {
+              "token": "}},",
+              "logprob": -0.1778,
+              "prob_pct": 83.71
+            },
+            {
+              "token": "}}",
+              "logprob": -1.9278,
+              "prob_pct": 14.55
+            },
+            {
+              "token": "},",
+              "logprob": -4.0528,
+              "prob_pct": 1.74
+            },
+            {
+              "token": "}],",
+              "logprob": -11.1153,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "}}}",
+              "logprob": -12.0528,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": " \"",
+          "delta_1_2": 12.625,
+          "top": [
+            {
+              "token": " \"",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": " \"_",
+              "logprob": -12.625,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\n",
+              "logprob": -13.875,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"__",
+              "logprob": -14.5625,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"$",
+              "logprob": -14.75,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": "required",
+          "delta_1_2": 4.5,
+          "top": [
+            {
+              "token": "required",
+              "logprob": -0.0112,
+              "prob_pct": 98.89
+            },
+            {
+              "token": "additional",
+              "logprob": -4.5112,
+              "prob_pct": 1.1
+            },
+            {
+              "token": "requires",
+              "logprob": -10.7612,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "min",
+              "logprob": -11.2612,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "ex",
+              "logprob": -11.6362,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "\":",
+          "delta_1_2": 12.4375,
+          "top": [
+            {
+              "token": "\":",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "\\\":",
+              "logprob": -12.4375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\":[\"",
+              "logprob": -14.0,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\",",
+              "logprob": -14.5625,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "':",
+              "logprob": -14.75,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "picked": " [\"",
+          "delta_1_2": 7.0,
+          "top": [
+            {
+              "token": " [\"",
+              "logprob": -0.0012,
+              "prob_pct": 99.88
+            },
+            {
+              "token": " []",
+              "logprob": -7.0012,
+              "prob_pct": 0.09
+            },
+            {
+              "token": " [",
+              "logprob": -8.6262,
+              "prob_pct": 0.02
+            },
+            {
+              "token": " \"",
+              "logprob": -9.2512,
+              "prob_pct": 0.01
+            },
+            {
+              "token": " {\"",
+              "logprob": -11.1262,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107317_task0_pre_quote",
+      "title": "107317 task 0 end (before \" \u2014 needs \"}}, {)",
+      "expected": "\"}}, {",
+      "key_step": 0,
+      "emitted": "\"}}, {\"context\":",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "\"}",
+          "delta_1_2": 0.375,
+          "top": [
+            {
+              "token": "\"}",
+              "logprob": -0.663,
+              "prob_pct": 51.53
+            },
+            {
+              "token": "\"},",
+              "logprob": -1.038,
+              "prob_pct": 35.42
+            },
+            {
+              "token": "\"}}",
+              "logprob": -2.038,
+              "prob_pct": 13.03
+            },
+            {
+              "token": "\",",
+              "logprob": -8.663,
+              "prob_pct": 0.02
+            },
+            {
+              "token": "}}",
+              "logprob": -11.8505,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": "},",
+          "delta_1_2": 11.375,
+          "top": [
+            {
+              "token": "},",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "],",
+              "logprob": -11.375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "]",
+              "logprob": -11.625,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "}]",
+              "logprob": -13.875,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "},{\"",
+              "logprob": -14.1875,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": " {\"",
+          "delta_1_2": 10.125,
+          "top": [
+            {
+              "token": " {\"",
+              "logprob": -0.0001,
+              "prob_pct": 99.99
+            },
+            {
+              "token": " \"",
+              "logprob": -10.1251,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\n",
+              "logprob": -10.6251,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " {",
+              "logprob": -12.1876,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "{\"",
+              "logprob": -13.4376,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "context",
+          "delta_1_2": 4.0,
+          "top": [
+            {
+              "token": "context",
+              "logprob": -0.0234,
+              "prob_pct": 97.69
+            },
+            {
+              "token": "goal",
+              "logprob": -4.0234,
+              "prob_pct": 1.79
+            },
+            {
+              "token": "tasks",
+              "logprob": -5.6484,
+              "prob_pct": 0.35
+            },
+            {
+              "token": "goals",
+              "logprob": -7.6484,
+              "prob_pct": 0.05
+            },
+            {
+              "token": "status",
+              "logprob": -9.0859,
+              "prob_pct": 0.01
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "picked": "\":",
+          "delta_1_2": 13.75,
+          "top": [
+            {
+              "token": "\":",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "\"):",
+              "logprob": -13.75,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\":\"",
+              "logprob": -14.1875,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\",",
+              "logprob": -14.375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\"]:",
+              "logprob": -15.0,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107324_task0_pre_quote",
+      "title": "107324 task 0 end (before \" \u2014 needs \"}}, {)",
+      "expected": "\"}}, {",
+      "key_step": 0,
+      "emitted": "\"}}, {\"context\":",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "\"}",
+          "delta_1_2": 0.5,
+          "top": [
+            {
+              "token": "\"}",
+              "logprob": -0.5309,
+              "prob_pct": 58.81
+            },
+            {
+              "token": "\"},",
+              "logprob": -1.0309,
+              "prob_pct": 35.67
+            },
+            {
+              "token": "\"}}",
+              "logprob": -2.9059,
+              "prob_pct": 5.47
+            },
+            {
+              "token": "\",",
+              "logprob": -7.5309,
+              "prob_pct": 0.05
+            },
+            {
+              "token": "}},",
+              "logprob": -12.5934,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": "},",
+          "delta_1_2": 13.125,
+          "top": [
+            {
+              "token": "},",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "},{\"",
+              "logprob": -13.125,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "],",
+              "logprob": -13.375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "]",
+              "logprob": -13.375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "),",
+              "logprob": -14.625,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": " {\"",
+          "delta_1_2": 7.5,
+          "top": [
+            {
+              "token": " {\"",
+              "logprob": -0.0007,
+              "prob_pct": 99.93
+            },
+            {
+              "token": " \"",
+              "logprob": -7.5007,
+              "prob_pct": 0.06
+            },
+            {
+              "token": "\n",
+              "logprob": -9.5632,
+              "prob_pct": 0.01
+            },
+            {
+              "token": " {",
+              "logprob": -11.7507,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " -",
+              "logprob": -12.0632,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "context",
+          "delta_1_2": 2.25,
+          "top": [
+            {
+              "token": "context",
+              "logprob": -0.106,
+              "prob_pct": 89.94
+            },
+            {
+              "token": "goal",
+              "logprob": -2.356,
+              "prob_pct": 9.48
+            },
+            {
+              "token": "role",
+              "logprob": -6.981,
+              "prob_pct": 0.09
+            },
+            {
+              "token": "kind",
+              "logprob": -7.856,
+              "prob_pct": 0.04
+            },
+            {
+              "token": "description",
+              "logprob": -8.106,
+              "prob_pct": 0.03
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "picked": "\":",
+          "delta_1_2": 12.875,
+          "top": [
+            {
+              "token": "\":",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "\"):",
+              "logprob": -12.875,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\":\"",
+              "logprob": -13.0625,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\",",
+              "logprob": -13.375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\"]:",
+              "logprob": -13.6875,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107317_task1_after_broken_task0",
+      "title": "107317 task 1 end (AFTER broken task 0 '},')",
+      "expected": "\"}, { (copy control)",
+      "key_step": 0,
+      "emitted": "\"}, {\"context\":",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "\"},",
+          "delta_1_2": 5.75,
+          "top": [
+            {
+              "token": "\"},",
+              "logprob": -0.0047,
+              "prob_pct": 99.53
+            },
+            {
+              "token": "\",",
+              "logprob": -5.7547,
+              "prob_pct": 0.32
+            },
+            {
+              "token": "\"}",
+              "logprob": -6.8797,
+              "prob_pct": 0.1
+            },
+            {
+              "token": "\"}}",
+              "logprob": -7.6297,
+              "prob_pct": 0.05
+            },
+            {
+              "token": "'},",
+              "logprob": -12.0047,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": " {\"",
+          "delta_1_2": 8.625,
+          "top": [
+            {
+              "token": " {\"",
+              "logprob": -0.0003,
+              "prob_pct": 99.97
+            },
+            {
+              "token": " \"",
+              "logprob": -8.6253,
+              "prob_pct": 0.02
+            },
+            {
+              "token": "{\"",
+              "logprob": -10.8128,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " {",
+              "logprob": -10.8753,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"{\\\"",
+              "logprob": -11.6253,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": "context",
+          "delta_1_2": 7.0,
+          "top": [
+            {
+              "token": "context",
+              "logprob": -0.0014,
+              "prob_pct": 99.86
+            },
+            {
+              "token": "goal",
+              "logprob": -7.0014,
+              "prob_pct": 0.09
+            },
+            {
+              "token": "goals",
+              "logprob": -10.4389,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "gap",
+              "logprob": -10.8139,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "kind",
+              "logprob": -10.8139,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "\":",
+          "delta_1_2": 13.25,
+          "top": [
+            {
+              "token": "\":",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "\"):",
+              "logprob": -13.25,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\\\":",
+              "logprob": -13.8125,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\":\"",
+              "logprob": -13.875,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "\",",
+              "logprob": -14.5,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "107317_task1_after_repaired_task0",
+      "title": "107317 task 1 end (AFTER repaired task 0 '}},')",
+      "expected": "\"}}, { (copy control)",
+      "key_step": 0,
+      "emitted": "\"}}, {\"context",
+      "steps": [
+        {
+          "step": 0,
+          "picked": "\"}",
+          "delta_1_2": 5.75,
+          "top": [
+            {
+              "token": "\"}",
+              "logprob": -0.0034,
+              "prob_pct": 99.66
+            },
+            {
+              "token": "\"}}",
+              "logprob": -5.7534,
+              "prob_pct": 0.32
+            },
+            {
+              "token": "\"},",
+              "logprob": -8.8784,
+              "prob_pct": 0.01
+            },
+            {
+              "token": "\",",
+              "logprob": -9.5034,
+              "prob_pct": 0.01
+            },
+            {
+              "token": "\"",
+              "logprob": -12.7534,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "picked": "},",
+          "delta_1_2": 13.3125,
+          "top": [
+            {
+              "token": "},",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": "},{\"",
+              "logprob": -13.3125,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "()},",
+              "logprob": -16.75,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "],",
+              "logprob": -16.8125,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "}]",
+              "logprob": -17.125,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "picked": " {\"",
+          "delta_1_2": 12.4375,
+          "top": [
+            {
+              "token": " {\"",
+              "logprob": -0.0,
+              "prob_pct": 100.0
+            },
+            {
+              "token": " {",
+              "logprob": -12.4375,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " \"",
+              "logprob": -12.625,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " {'",
+              "logprob": -13.0625,
+              "prob_pct": 0.0
+            },
+            {
+              "token": " (\"",
+              "logprob": -13.125,
+              "prob_pct": 0.0
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "picked": "context",
+          "delta_1_2": 8.625,
+          "top": [
+            {
+              "token": "context",
+              "logprob": -0.0004,
+              "prob_pct": 99.96
+            },
+            {
+              "token": "goal",
+              "logprob": -8.6254,
+              "prob_pct": 0.02
+            },
+            {
+              "token": "goals",
+              "logprob": -10.7504,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "contexts",
+              "logprob": -11.5629,
+              "prob_pct": 0.0
+            },
+            {
+              "token": "category",
+              "logprob": -11.8129,
+              "prob_pct": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

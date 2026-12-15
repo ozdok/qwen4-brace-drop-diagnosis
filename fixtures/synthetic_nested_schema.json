@@ -1,0 +1,254 @@
+{
+  "description": "Privacy-clean synthetic nested JSON Schema fixtures reproducing the Qwen4-35B-A3B consecutive closing-brace BPE trap and in-context copy lock-in.",
+  "natural_order": {
+    "user_msg": "Compare PCIe Gen4 x4 vs Gen4 x16 all-reduce bandwidth on dual Ampere GPUs across vLLM and NCCL. Dispatch three parallel research lanes (hardware specs, NCCL benchmarks, vLLM TP2 overheads) in one delegate_task call with strict output_schema.",
+    "assistant_preface": "I'll launch three parallel research lanes now.\n\n",
+    "task0": {
+      "goal": "Lane 1/3: Collect primary-source PCIe Gen4 x4 vs x16 measured H2D/D2H and P2P bandwidth numbers on dual Ampere GPUs without NVLink.",
+      "context": "We are evaluating whether PCIe Gen4 x4 bottlenecks TP2 all-reduce during prefill vs decode. Search official NVIDIA docs, NCCL all_reduce_perf logs, and published dual-GPU benchmarks. Keep every claim tied to a verbatim source excerpt.",
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "lane": {
+            "type": "string"
+          },
+          "hardware_matrix": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "topology": {
+                  "type": "string"
+                },
+                "link_spec": {
+                  "type": "string"
+                },
+                "measured_gbps": {
+                  "type": "number"
+                },
+                "overhead_notes": {
+                  "type": "string"
+                },
+                "source_url": {
+                  "type": "string"
+                },
+                "confidence": {
+                  "type": "string",
+                  "enum": [
+                    "high",
+                    "medium",
+                    "low"
+                  ]
+                }
+              },
+              "required": [
+                "topology",
+                "link_spec",
+                "measured_gbps",
+                "source_url",
+                "confidence"
+              ]
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "excerpt": {
+                  "type": "string"
+                },
+                "claim_supported": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "url",
+                "title",
+                "excerpt",
+                "claim_supported"
+              ]
+            }
+          },
+          "contradictions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "done": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "lane",
+          "hardware_matrix",
+          "sources",
+          "done"
+        ]
+      }
+    }
+  },
+  "alphabetical_order": {
+    "user_msg": "Survey open-weight MoE inference benchmarks across vLLM, SGLang, and TensorRT-LLM. Dispatch 3 parallel research tasks in one delegate_task call: (1) quantization methods, (2) KV-cache compression, and (3) speculative decoding, each with an output_schema.",
+    "assistant_preface": "I will dispatch all 3 parallel research lanes in one delegate_task call.\n\n",
+    "task0": {
+      "context": "Lane 1 of 3. Focus on reproducible MoE quantization benchmarks with explicit hardware, engine versions, and batch sizes.",
+      "goal": "Compile published MoE quantization benchmarks comparing W4A16, W8A8 INT8, and FP8 on open-weight models.",
+      "output_schema": {
+        "properties": {
+          "done": {
+            "type": "boolean"
+          },
+          "findings": {
+            "items": {
+              "properties": {
+                "claim": {
+                  "type": "string"
+                },
+                "confidence": {
+                  "enum": [
+                    "high",
+                    "medium",
+                    "low"
+                  ],
+                  "type": "string"
+                },
+                "metric": {
+                  "type": "string"
+                },
+                "source_url": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "claim",
+                "metric",
+                "source_url"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "lane": {
+            "type": "string"
+          },
+          "sources": {
+            "items": {
+              "properties": {
+                "claim_supported": {
+                  "type": "boolean"
+                },
+                "excerpt": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "url",
+                "title",
+                "excerpt"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "lane",
+          "findings",
+          "sources",
+          "done"
+        ],
+        "type": "object"
+      }
+    },
+    "task1": {
+      "context": "Lane 2 of 3. Focus on measured context-length scaling and accuracy retention under FP8 and INT8 KV caches.",
+      "goal": "Compile published KV-cache quantization benchmarks for long-context MoE serving.",
+      "output_schema": {
+        "properties": {
+          "done": {
+            "type": "boolean"
+          },
+          "findings": {
+            "items": {
+              "properties": {
+                "claim": {
+                  "type": "string"
+                },
+                "confidence": {
+                  "enum": [
+                    "high",
+                    "medium",
+                    "low"
+                  ],
+                  "type": "string"
+                },
+                "metric": {
+                  "type": "string"
+                },
+                "source_url": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "claim",
+                "metric",
+                "source_url"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "lane": {
+            "type": "string"
+          },
+          "sources": {
+            "items": {
+              "properties": {
+                "claim_supported": {
+                  "type": "boolean"
+                },
+                "excerpt": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "url",
+                "title",
+                "excerpt"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "lane",
+          "findings",
+          "sources",
+          "done"
+        ],
+        "type": "object"
+      }
+    }
+  }
+}
